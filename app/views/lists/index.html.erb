@@ -1,0 +1,24 @@
+<div class="banner">
+  <div class="banner-gradient"></div>
+  <div class="container banner-content">
+    <h1>Save any kind of movies</h1>
+    <p><%= @lists.first&.name || "Classic" %></p>
+  </div>
+</div>
+
+<div class="container lists-section">
+  <div class="lists-header">
+    <h2>My Lists</h2>
+    <%= link_to "Create a new list", new_list_path, class: "btn btn-primary" %>
+  </div>
+
+  <div class="cards">
+    <% @lists.each do |list| %>
+      <%= link_to list_path(list) do %>
+        <div class="card-category">
+          <%= list.name %>
+        </div>
+      <% end %>
+    <% end %>
+  </div>
+</div>

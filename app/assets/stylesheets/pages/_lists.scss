@@ -1,0 +1,114 @@
+// app/assets/stylesheets/pages/_lists.scss
+
+.banner {
+  background-image: url('https://images.unsplash.com/photo-1635100431192-180372735b06?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+  height: 380px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: white;
+
+
+  .banner-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.7),
+      rgba(0, 0, 0, 0.2)
+    );
+  }
+
+  .banner-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    text-align: center;
+
+    h1 {
+      font-size: 42px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-size: 20px;
+      font-weight: 500;
+    }
+  }
+}
+
+// ส่วน lists ด้านล่าง
+.lists-section {
+  padding: 40px 0 60px;
+  text-decoration: none !important;
+  color: inherit;
+
+
+  .lists-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+
+    h2 {
+      margin: 0;
+      font-size: 24px;
+    }
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-gap: 24px;
+  }
+
+  .card-category {
+    background-image: url('https://images.unsplash.com/photo-1574923930958-9b653a0e5148?q=80&w=1931&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    height: 180px;
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+    transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+    text-decoration: none;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 35px rgba(0, 0, 0, 0.24);
+    }
+  }
+}
+
+// หน้า show list
+.list-show-page {
+  padding: 40px 0 60px;
+
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+
+    h1 {
+      margin: 0;
+    }
+  }
+
+  .movie-list {
+    margin-top: 24px;
+
+    li {
+      margin-bottom: 8px;
+    }
+  }
+}
